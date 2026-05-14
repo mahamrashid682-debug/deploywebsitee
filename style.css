@@ -1,0 +1,38 @@
+body {
+    background-color: #f4f6f9cc;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 70%;
+    margin: 40px auto;
+    padding: 20px;
+    border: 2px solid #333;
+    background-color: white;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+.intro-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.intro-text {
+    width: 60%;
+}
+
+.intro-image img {
+    width: 100px;
+    border: 2px solid black;
+    padding: 5px;
+}
+ul {
+    line-height: 1.6;
+}
+a {
+    color: blue;
+    font-weight: bold;
+}
